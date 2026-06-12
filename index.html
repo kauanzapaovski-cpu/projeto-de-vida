@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Conversor de Tempo</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <main class="container">
+    <h1>⏱️ Conversor de Tempo</h1>
+
+    <label for="valor">Valor:</label>
+    <input type="number" id="valor" placeholder="Digite um número" />
+
+    <label for="de">De:</label>
+    <select id="de">
+      <option value="segundos">Segundos</option>
+      <option value="minutos">Minutos</option>
+      <option value="horas">Horas</option>
+      <option value="dias">Dias</option>
+    </select>
+
+    <label for="para">Para:</label>
+    <select id="para">
+      <option value="segundos">Segundos</option>
+      <option value="minutos">Minutos</option>
+      <option value="horas">Horas</option>
+      <option value="dias">Dias</option>
+    </select>
+
+    <button onclick="converter()">Converter</button>
+
+    <p id="resultado">Resultado aparecerá aqui</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
